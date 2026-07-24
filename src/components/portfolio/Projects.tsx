@@ -1,0 +1,100 @@
+import { motion } from "motion/react";
+import { Github, ExternalLink, UtensilsCrossed, PenLine, Leaf } from "lucide-react";
+import { Section } from "./Section";
+
+const projects = [
+  {
+    icon: UtensilsCrossed,
+    title: "Food Bridge",
+    tag: "Food Donation Platform",
+    desc: "A platform connecting food donors with NGOs and shelters to reduce food waste and fight hunger.",
+    stack: ["React", "Node.js", "MongoDB", "Express"],
+    gradient: "from-orange-500/40 to-amber-500/10",
+  },
+  {
+    icon: PenLine,
+    title: "Blogging Platform",
+    tag: "PHP + MySQL",
+    desc: "A full-stack blogging site with authentication, rich-text editing, and admin controls.",
+    stack: ["PHP", "MySQL", "Bootstrap", "CodeIgniter"],
+    gradient: "from-amber-500/40 to-orange-600/10",
+  },
+  {
+    icon: Leaf,
+    title: "Plant Care Reminder",
+    tag: "Flutter + Firebase",
+    desc: "A cross-platform mobile app that reminds users to care for their plants with smart schedules.",
+    stack: ["Flutter", "Firebase", "Dart"],
+    gradient: "from-orange-600/40 to-red-500/10",
+  },
+];
+
+export function Projects() {
+  return (
+    <Section
+      id="projects"
+      eyebrow="Featured Projects"
+      title={<>Selected <span className="text-gradient">work</span></>}
+      subtitle="A few things I've designed, engineered and shipped end-to-end."
+    >
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {projects.map((p, i) => (
+          <motion.article
+            key={p.title}
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: i * 0.08 }}
+            whileHover={{ y: -8 }}
+            className="glass group relative flex flex-col overflow-hidden rounded-3xl"
+          >
+            <div className={`relative h-48 overflow-hidden bg-gradient-to-br ${p.gradient}`}>
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(255,107,0,0.35),transparent_60%)]" />
+              <div className="absolute inset-0 flex items-center justify-center">
+                <div className="glass grid h-24 w-24 place-items-center rounded-3xl border-primary/30">
+                  <p.icon className="h-10 w-10 text-primary" />
+                </div>
+              </div>
+              <div className="absolute right-4 top-4 rounded-full border border-white/20 bg-black/40 px-3 py-1 text-[10px] font-medium uppercase tracking-wider text-foreground backdrop-blur">
+                {p.tag}
+              </div>
+            </div>
+
+            <div className="flex flex-1 flex-col p-6">
+              <h3 className="font-display text-xl font-bold transition-colors group-hover:text-primary">
+                {p.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{p.desc}</p>
+              <div className="mt-4 flex flex-wrap gap-1.5">
+                {p.stack.map((s) => (
+                  <span
+                    key={s}
+                    className="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-[11px] text-muted-foreground"
+                  >
+                    {s}
+                  </span>
+                ))}
+              </div>
+              <div className="mt-6 flex gap-2">
+                <a
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold transition-colors hover:border-primary/40 hover:text-primary"
+                >
+                  <Github className="h-4 w-4" /> Code
+                </a>
+                <a
+                  href="#"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground transition-transform hover:scale-[1.03]"
+                >
+                  <ExternalLink className="h-4 w-4" /> Live Demo
+                </a>
+              </div>
+            </div>
+          </motion.article>
+        ))}
+      </div>
+    </Section>
+  );
+}

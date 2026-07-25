@@ -48,10 +48,10 @@ export function Contact() {
             </p>
             <div className="mt-6 space-y-3">
               {[
-                { icon: Mail, label: "shubh.gupta@example.com", href: "mailto:shubh.gupta@example.com" },
-                { icon: Phone, label: "+91 00000 00000", href: "tel:+910000000000" },
-                { icon: Linkedin, label: "linkedin.com/in/shubhgupta", href: "https://linkedin.com" },
-                { icon: Github, label: "github.com/shubhgupta", href: "https://github.com" },
+                { icon: Mail, label: "shubhgupta1707@gmail.com", href: "mailto:shubhgupta1707@gmail.com" },
+                { icon: Phone, label: "+91-75719-21707", href: "tel:+917571921707" },
+                { icon: Linkedin, label: "linkedin.com/in/shubhh-gupta", href: "https://linkedin.com/in/shubhh-gupta" },
+                { icon: Github, label: "github.com/Shubhh-007", href: "https://github.com/Shubhh-007" },
               ].map((c) => (
                 <a
                   key={c.label}
@@ -94,7 +94,7 @@ export function Contact() {
             <button
               type="submit"
               disabled={sent}
-              className="glow-orange group inline-flex items-center justify-center gap-2 rounded-2xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.02] disabled:opacity-70"
+              className="glow-primary group inline-flex items-center justify-center gap-2 rounded-2xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.02] disabled:opacity-70"
             >
               {sent ? (
                 <>

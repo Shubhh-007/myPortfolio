@@ -52,7 +52,7 @@ export function DSA() {
         {[
           { icon: Target, k: 150, s: "+", label: "Problems Solved" },
           { icon: Trophy, k: 1600, s: "", label: "LeetCode Rating" },
-          { icon: Flame, k: 60, s: "d", label: "Longest Streak" },
+          { icon: Flame, k: 50, s: "d+", label: "Longest Streak" },
         ].map((c) => (
           <div key={c.label} className="glass relative overflow-hidden rounded-3xl p-6">
             <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-primary/10 blur-2xl" />

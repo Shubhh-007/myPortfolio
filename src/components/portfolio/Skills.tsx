@@ -3,11 +3,11 @@ import { Code, Layout, Server, Database, Wrench } from "lucide-react";
 import { Section } from "./Section";
 
 const groups = [
-  { icon: Code, title: "Languages", items: ["C++", "JavaScript", "PHP"] },
-  { icon: Layout, title: "Frontend", items: ["HTML", "CSS", "Bootstrap", "React"] },
-  { icon: Server, title: "Backend", items: ["Node.js", "Express", "CodeIgniter"] },
-  { icon: Database, title: "Database", items: ["MySQL", "MongoDB"] },
-  { icon: Wrench, title: "Tools", items: ["Git", "GitHub", "VS Code", "Postman"] },
+  { icon: Code, title: "Languages", items: ["Python", "JavaScript", "C++"] },
+  { icon: Layout, title: "Frontend", items: ["React", "HTML5", "CSS3"] },
+  { icon: Server, title: "Backend", items: ["Django", "Node.js", "PHP"] },
+  { icon: Database, title: "Databases", items: ["SQL", "MongoDB"] },
+  { icon: Wrench, title: "Tools & Others", items: ["Git", "GitHub", "DSA", "NumPy"] },
 ];
 
 export function Skills() {
@@ -27,7 +27,7 @@ export function Skills() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: idx * 0.05 }}
             whileHover={{ y: -6 }}
-            className="glass group relative overflow-hidden rounded-3xl p-6 transition-shadow hover:shadow-[0_20px_60px_-20px_rgba(255,107,0,0.35)]"
+            className="glass group relative overflow-hidden rounded-3xl p-6 transition-shadow hover:shadow-[0_20px_60px_-20px_rgba(59,130,246,0.35)]"
           >
             <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-primary/10 blur-2xl transition-all group-hover:bg-primary/20" />
             <div className="relative">

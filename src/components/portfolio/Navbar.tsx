@@ -58,7 +58,7 @@ export function Navbar() {
           <div className="flex items-center gap-2">
             <a
               href="/resume.pdf"
-              className="glow-orange group hidden items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.03] sm:inline-flex"
+              className="glow-primary group hidden items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.03] sm:inline-flex"
             >
               <Download className="h-4 w-4" />
               Resume

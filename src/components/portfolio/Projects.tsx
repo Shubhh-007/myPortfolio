@@ -5,27 +5,27 @@ import { Section } from "./Section";
 const projects = [
   {
     icon: UtensilsCrossed,
-    title: "Food Bridge",
-    tag: "Food Donation Platform",
-    desc: "A platform connecting food donors with NGOs and shelters to reduce food waste and fight hunger.",
-    stack: ["React", "Node.js", "MongoDB", "Express"],
-    gradient: "from-orange-500/40 to-amber-500/10",
+    title: "Food Donation Web App",
+    tag: "React + Node.js",
+    desc: "Developed a web application connecting food donors with NGOs and volunteers for efficient food distribution.",
+    stack: ["React", "Node.js", "JavaScript", "MongoDB"],
+    gradient: "from-blue-500/40 to-cyan-500/10",
   },
   {
     icon: PenLine,
-    title: "Blogging Platform",
-    tag: "PHP + MySQL",
-    desc: "A full-stack blogging site with authentication, rich-text editing, and admin controls.",
-    stack: ["PHP", "MySQL", "Bootstrap", "CodeIgniter"],
-    gradient: "from-amber-500/40 to-orange-600/10",
+    title: "AI Symptoms Pro",
+    tag: "AI Healthcare",
+    desc: "An AI-powered application to analyze user symptoms and provide preliminary health insights.",
+    stack: ["React", "Python", "AI", "Node.js"],
+    gradient: "from-cyan-500/40 to-blue-600/10",
   },
   {
     icon: Leaf,
-    title: "Plant Care Reminder",
-    tag: "Flutter + Firebase",
-    desc: "A cross-platform mobile app that reminds users to care for their plants with smart schedules.",
-    stack: ["Flutter", "Firebase", "Dart"],
-    gradient: "from-orange-600/40 to-red-500/10",
+    title: "FinTrac",
+    tag: "Finance Tracker",
+    desc: "A comprehensive financial tracking platform for managing personal expenses and budgets effectively.",
+    stack: ["React", "Node.js", "MongoDB", "Express"],
+    gradient: "from-blue-600/40 to-indigo-500/10",
   },
 ];
 
@@ -49,7 +49,7 @@ export function Projects() {
             className="glass group relative flex flex-col overflow-hidden rounded-3xl"
           >
             <div className={`relative h-48 overflow-hidden bg-gradient-to-br ${p.gradient}`}>
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(255,107,0,0.35),transparent_60%)]" />
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(59,130,246,0.35),transparent_60%)]" />
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="glass grid h-24 w-24 place-items-center rounded-3xl border-primary/30">
                   <p.icon className="h-10 w-10 text-primary" />

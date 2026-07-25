@@ -17,15 +17,15 @@ export function Portfolio() {
     <div className="relative min-h-screen overflow-hidden bg-background text-foreground">
       {/* Ambient background */}
       <div className="pointer-events-none fixed inset-0 -z-10">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,theme(colors.orange.500/15%),transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,theme(colors.blue.500/15%),transparent_60%)]" />
         <div className="absolute inset-0 bg-[linear-gradient(180deg,#0a0705_0%,#0d0906_50%,#08060a_100%)]" />
-        <div className="animate-blob absolute -left-24 top-24 h-96 w-96 rounded-full bg-orange-500/20 blur-3xl" />
+        <div className="animate-blob absolute -left-24 top-24 h-96 w-96 rounded-full bg-blue-500/20 blur-3xl" />
         <div
-          className="animate-blob absolute right-0 top-1/3 h-[28rem] w-[28rem] rounded-full bg-amber-500/10 blur-3xl"
+          className="animate-blob absolute right-0 top-1/3 h-[28rem] w-[28rem] rounded-full bg-cyan-500/10 blur-3xl"
           style={{ animationDelay: "-4s" }}
         />
         <div
-          className="animate-blob absolute bottom-0 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-orange-600/15 blur-3xl"
+          className="animate-blob absolute bottom-0 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-blue-600/15 blur-3xl"
           style={{ animationDelay: "-8s" }}
         />
         {/* grid */}

@@ -5,24 +5,24 @@ import { Section } from "./Section";
 const items = [
   {
     icon: GraduationCap,
-    title: "B.Tech — CSE (Data Science)",
-    place: "NIET Greater Noida",
-    period: "2022 — 2026",
-    detail: "Coursework in DSA, DBMS, OS, ML, and full-stack web development.",
+    title: "B.Tech — Computer Science & Engineering",
+    place: "NIET, Greater Noida",
+    period: "2023 — 2027",
+    detail: "CGPA: 8.0",
   },
   {
     icon: BookOpen,
-    title: "Intermediate (12th)",
-    place: "CBSE",
-    period: "2020 — 2022",
-    detail: "Physics, Chemistry, Mathematics with Computer Science.",
+    title: "Senior Secondary (Class XII) — PCM, UP Board",
+    place: "MG Inter College, Gorakhpur",
+    period: "2021 — 2022",
+    detail: "Score: 69%",
   },
   {
     icon: School,
-    title: "High School (10th)",
-    place: "CBSE",
-    period: "2020",
-    detail: "Foundation years — first taste of programming.",
+    title: "Secondary (Class X) — CBSE",
+    place: "Saraswati Shishu Mandir Sr. Sec. School",
+    period: "2019 — 2020",
+    detail: "Score: 92%",
   },
 ];
 

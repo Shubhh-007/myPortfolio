@@ -12,7 +12,7 @@ export function MouseGlow() {
       aria-hidden
       className="pointer-events-none fixed inset-0 z-0 hidden md:block"
       style={{
-        background: `radial-gradient(600px circle at ${pos.x}px ${pos.y}px, rgba(255,107,0,0.12), transparent 60%)`,
+        background: `radial-gradient(600px circle at ${pos.x}px ${pos.y}px, rgba(59,130,246,0.12), transparent 60%)`,
         transition: "background 120ms ease-out",
       }}
     />

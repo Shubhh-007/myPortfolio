@@ -3,10 +3,9 @@ import { BadgeCheck } from "lucide-react";
 import { Section } from "./Section";
 
 const certs = [
-  { title: "Full Stack Web Development", org: "Certified Program", year: "2024" },
-  { title: "Data Structures & Algorithms", org: "Coding Ninjas", year: "2024" },
-  { title: "MongoDB Basics", org: "MongoDB University", year: "2024" },
-  { title: "React — The Complete Guide", org: "Udemy", year: "2023" },
+  { title: "Python Programming Certification", org: "YBI Foundation", year: "2024" },
+  { title: "Deloitte Australia Cyber Job Simulation", org: "Forage", year: "2024" },
+  { title: "AWS Academy Graduate", org: "Cloud Architecting", year: "2024" },
 ];
 
 export function Certifications() {

@@ -83,7 +83,7 @@ export function Hero() {
           <div className="mt-8 flex flex-wrap gap-3">
             <a
               href="#contact"
-              className="glow-orange group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.03]"
+              className="glow-primary group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.03]"
             >
               Hire Me
               <Send className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -122,7 +122,7 @@ export function Hero() {
         <div className="relative mx-auto aspect-square w-full max-w-[520px]">
           <div className="animate-blob absolute inset-8 rounded-full bg-primary/25 blur-3xl" />
           <div
-            className="animate-blob absolute inset-16 rounded-full bg-amber-500/20 blur-3xl"
+            className="animate-blob absolute inset-16 rounded-full bg-cyan-500/20 blur-3xl"
             style={{ animationDelay: "-3s" }}
           />
 
@@ -138,7 +138,7 @@ export function Hero() {
               alt="3D illustration of Shubh Gupta coding on a laptop"
               width={1024}
               height={1024}
-              className="animate-float-y relative z-10 h-full w-full object-contain drop-shadow-[0_20px_60px_rgba(255,107,0,0.25)]"
+              className="animate-float-y relative z-10 h-full w-full object-contain drop-shadow-[0_20px_60px_rgba(59,130,246,0.25)]"
             />
           </motion.div>
 

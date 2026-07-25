@@ -5,31 +5,10 @@ import { Section } from "./Section";
 const items = [
   {
     icon: Briefcase,
-    title: "Full Stack Intern",
-    org: "Tech Startup",
-    period: "2025",
-    desc: "Shipped features for a customer dashboard using React, Node.js and MongoDB in an agile team.",
-  },
-  {
-    icon: GraduationCap,
-    title: "MERN Training",
-    org: "Certified Program",
-    period: "2024",
-    desc: "Deep-dived MongoDB, Express, React and Node with hands-on production-style projects.",
-  },
-  {
-    icon: Trophy,
-    title: "Hackathons",
-    org: "Multiple events",
-    period: "2023 — Present",
-    desc: "Built prototypes under 24-48 hours, winning recognition for creativity and execution.",
-  },
-  {
-    icon: GitBranch,
-    title: "Open Source",
-    org: "GitHub Contributions",
-    period: "Ongoing",
-    desc: "Contributor to public repositories — bug fixes, docs, and small features.",
+    title: "Python Intern",
+    org: "YBI Foundation",
+    period: "Aug 2024 (2 Weeks)",
+    desc: "Developed Python scripts to solve logic-based problems, implemented core data structures, worked with file handling, and optimized programs for reliability.",
   },
 ];
 
@@ -74,7 +53,7 @@ export function Experience() {
                     <p className="mt-3 text-sm text-muted-foreground">{it.desc}</p>
                   </div>
                 </div>
-                <div className="absolute left-4 top-6 h-4 w-4 -translate-x-1/2 rounded-full bg-primary shadow-[0_0_14px_3px_rgba(255,107,0,0.6)] md:left-1/2" />
+                <div className="absolute left-4 top-6 h-4 w-4 -translate-x-1/2 rounded-full bg-primary shadow-[0_0_14px_3px_rgba(59,130,246,0.6)] md:left-1/2" />
               </motion.div>
             );
           })}

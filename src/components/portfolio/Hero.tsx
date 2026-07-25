@@ -132,14 +132,15 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="relative h-full w-full"
           >
-            <div className="glass absolute inset-6 rounded-[2.5rem] border-primary/20" />
-            <img
-              src={heroAsset.url}
-              alt="3D illustration of Shubh Gupta coding on a laptop"
-              width={1024}
-              height={1024}
-              className="animate-float-y relative z-10 h-full w-full object-contain drop-shadow-[0_20px_60px_rgba(59,130,246,0.25)]"
-            />
+            <div className="glass animate-float-y absolute inset-6 overflow-hidden rounded-[2.5rem] border-primary/20">
+              <img
+                src="/profile.jpg"
+                alt="Profile photo"
+                width={1024}
+                height={1024}
+                className="h-full w-full object-cover"
+              />
+            </div>
           </motion.div>
 
           {floatChips.map((c, idx) => (
@@ -148,7 +149,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 + idx * 0.08 }}
-              className="glass animate-float-y absolute rounded-full px-3 py-1.5 text-xs font-medium"
+              className="glass animate-float-y absolute z-20 rounded-full px-3 py-1.5 text-xs font-medium"
               style={{ left: c.x, top: c.y, animationDelay: `${c.delay}s` }}
             >
               <span className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-primary" />
